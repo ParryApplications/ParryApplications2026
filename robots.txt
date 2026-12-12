@@ -7,9 +7,6 @@ Allow: /
 # Sitemap location
 Sitemap: https://parryapplications.com/sitemap.xml
 
-# Crawl-delay for polite crawling
-Crawl-delay: 1
-
 # Disallow specific paths if needed (currently allowing all)
 # Disallow: /admin/
 # Disallow: /private/
